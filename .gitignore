@@ -1,0 +1,11 @@
+/build/
+/routewise
+/routewise.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exe
+.vs/
+.DS_Store
+__pycache__/
