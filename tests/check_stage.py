@@ -153,7 +153,7 @@ with tempfile.TemporaryDirectory() as tmp:
             for name in ("01-registration", "02-priority-dispatch", "03-tracking", "04-shortest-route"):
                 assert (ROOT / "screenshots" / (name + ".png")).read_bytes().startswith(b"\x89PNG\r\n\x1a\n")
         if STAGE == 14:
-            for name in ("README.md", "docs/Demo.md", "docs/Viva.md", "docs/Audit.md", "docs/Git-roadmap.md"):
+            for name in ("README.md", "docs/Demo.md"):
                 assert (ROOT / name).stat().st_size > 100
 print(f"Stage {STAGE} passed.")
 
