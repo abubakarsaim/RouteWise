@@ -1,0 +1,124 @@
+19
+Warehouse
+19
+City Center
+19
+University
+19
+Hospital
+19
+Airport
+19
+Railway Station
+19
+Industrial Area
+19
+Residential Area
+20
+Warehouse
+City Center
+4
+20
+City Center
+University
+6
+20
+University
+Airport
+8
+20
+Warehouse
+Hospital
+9
+20
+Hospital
+Airport
+12
+20
+City Center
+Railway Station
+3
+20
+Railway Station
+Industrial Area
+5
+20
+Industrial Area
+Airport
+10
+20
+University
+Residential Area
+2
+20
+Residential Area
+Hospital
+4
+20
+Hospital
+Railway Station
+7
+1
+1
+Ayesha Khan
+03001234567
+Canal Road
+1
+2
+Hamza Ali
+03111234567
+University Town
+1
+3
+Noor Ahmed
+03221234567
+Railway Colony
+2
+101
+1
+Warehouse
+Airport
+1.0
+0
+2
+112
+2
+City Center
+University
+1.5
+0
+2
+123
+3
+Hospital
+Airport
+2.0
+2
+2
+134
+1
+Warehouse
+Airport
+2.5
+5
+2
+145
+2
+Railway Station
+Residential Area
+3.0
+5
+2
+156
+3
+Industrial Area
+Warehouse
+3.5
+1
+2
+167
+1
+University
+Hospital
+4.0
+3
